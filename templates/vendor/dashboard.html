@@ -1,0 +1,29 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<h2>Vendor Dashboard</h2>
+
+<h3>Available Service Requests</h3>
+<ul>
+  {% for req in service_requests %}
+    <li>
+      <strong>{{ req.title }}</strong> - {{ req.description }}
+      <a href="{% url 'add_response' req.id %}">Respond</a>
+    </li>
+  {% empty %}
+    <li>No service requests available.</li>
+  {% endfor %}
+</ul>
+
+<h3>My Responses</h3>
+<ul>
+  {% for resp in my_responses %}
+    <li>
+      To <strong>{{ resp.service_request.title }}</strong>: {{ resp.message }}
+      <small>({{ resp.created_at }})</small>
+    </li>
+  {% empty %}
+    <li>You have not responded to any requests yet.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

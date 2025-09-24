@@ -1,0 +1,61 @@
+/* General Layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #007bff;
+    padding: 10px 20px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button, .btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover, .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Service Requests */
+.request-card {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+.request-card:last-child {
+    border-bottom: none;
+}
+.request-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+.request-meta {
+    font-size: 14px;
+    color: #666;
+}

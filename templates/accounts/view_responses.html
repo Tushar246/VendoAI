@@ -1,0 +1,20 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<h2>Responses for: {{ service_request.title }}</h2>
+<p>{{ service_request.description }}</p>
+
+<h3>All Responses:</h3>
+<ul>
+  {% for resp in responses %}
+    <li>
+      <strong>{{ resp.vendor.username }}:</strong> {{ resp.message }} <br>
+      <small>{{ resp.created_at }}</small>
+    </li>
+  {% empty %}
+    <li>No responses yet.</li>
+  {% endfor %}
+</ul>
+
+<a href="{% url 'home' %}">Back to Home</a>
+{% endblock %}
