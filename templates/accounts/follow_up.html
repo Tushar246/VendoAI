@@ -1,0 +1,12 @@
+{% extends "accounts/base.html" %}
+{% block content %}
+  <h2>Answer a few more questions</h2>
+  <form method="post">
+    {% csrf_token %}
+    {% for q, a in sr.follow_up_data.items %}
+      <label>{{ q }}</label><br>
+      <input type="text" name="{{ q }}" value="{{ a }}" class="form-control"><br>
+    {% endfor %}
+    <button type="submit">Submit</button>
+  </form>
+{% endblock %}

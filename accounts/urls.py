@@ -11,4 +11,5 @@ urlpatterns = [
     path('request/<int:request_id>/responses/', views.view_responses, name='view_responses'),
     path('vendor/dashboard/', views.vendor_dashboard, name='vendor_dashboard'),
     path('vendor/respond/<int:request_id>/', views.add_response, name='add_response'),
+    path('follow-up/<int:request_id>/', views.follow_up_view, name="follow_up"),
 ]

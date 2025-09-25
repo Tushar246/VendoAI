@@ -1,10 +1,13 @@
 {% extends 'accounts/base.html' %}
 
 {% block content %}
-<h2>Create New Request</h2>
-<form method="post">
+  <h2>Create New Request</h2>
+
+  <form method="post">
     {% csrf_token %}
     {{ form.as_p }}
     <button type="submit" class="btn">Submit Request</button>
-</form>
+  </form>
+
+  <a href="{% url 'home' %}">Back to Home</a>
 {% endblock %}
